@@ -1,0 +1,12 @@
+**/obj/
+**/bin/
+**/.devcontainer/
+**/.vscode/
+**/.vs/
+BackupProject.exe
+**/*.exe
+**/output/
+**/old/
+**/junk/
+**/*.skb
+**/*.csproj.user
